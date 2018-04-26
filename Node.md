@@ -6,9 +6,9 @@ A Node in Prima Play is simply a stage of processing. A node can have inputs and
 ***
 # List of Nodes
 
-* [Generative Nodes](#generative_nodes)
-* [Processing Nodes](#processing_nodes)
-* [Render Nodes](#render_nodes)
+* [Generative Nodes](#generative-nodes)
+* [Processing Nodes](#processing-nodes)
+* [Render Nodes](#render-nodes)
 
 ## Generative Nodes
 
