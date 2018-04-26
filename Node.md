@@ -31,7 +31,7 @@ For each pixel, the map generator will return a Vector matching the coordinate t
 
 A very simple node, generates a random number for every pixel, resulting in noise.
 ***
-###ImageInputNode
+### ImageInputNode
 (0 in, 1 out)
 
 Although this node technically takes input in the form of an image from the filesystem, it still counts as a Generative node because the data is not from another node. Simply outputs an Image type.
