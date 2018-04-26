@@ -49,17 +49,17 @@ Nodes that have both inputs and outputs are called **Processing nodes**. They ta
 ### TransformNode
 (1 in, 1 out)
 
-Basic transform, uses a `Function<Vector2,Vector2>` object to define how the input Vector is transformed. An example would be applying a `Math.sin` operation on both the X and Y operators.
+Basic transform, uses a `Function<Vector2,Vector2>` object to define how the input Vector is transformed. An example would be applying a `Math.sin` operation on both the X and Y operators. There are some pre-defined formulas stored as static final fields in the TransformNode class, or you can apply your own using the `setFunction(Function<Vector2,Vector2> func)` method.
 ***
 ### CombineNode
 (2 in, 1 out)
 
-Combines 2 Vectors together using a `BiFunction<Vector2, Vector2, Vector2>`, in other words a function that takes 2 inputs and produces an output. There are some pre-defined formulas stored as static final fields in the CombineNode class, or you can make your own by using the `SetFunction(BiFunction<Vector2, Vector2, Vector2> func)` method.
+Combines 2 Vectors together using a `BiFunction<Vector2, Vector2, Vector2>`, in other words a function that takes 2 inputs and produces an output. There are some pre-defined formulas stored as static final fields in the CombineNode class, or you can apply your own by using the `setFunction(BiFunction<Vector2, Vector2, Vector2> func)` method.
 ***
 ### KaliedoNode
 (1 in, 1 out)
 
-This node takes a Vector and conditionally rotates it in order to create a Kaliedoscope effect. The details of this process are outside the scope of a general explanation, please see the KaliedoNode page for a more thorough explanation.
+This node takes a Vector and conditionally rotates it in order to create a Kaliedoscope effect. The details of this process are outside the scope of a general explanation, please see the KaliedoNode page for more information.
 ***
 ### MandelNode
 (1 in, 1 out)
