@@ -53,10 +53,16 @@ Basic transform, uses a `Function<Vector2,Vector2>` object to define how the inp
 ***
 ### CombineNode
 (2 in, 1 out)
+
+Combines 2 Vectors together using a `BiFunction<Vector2, Vector2, Vector2>`, in other words a function that takes 2 inputs and produces an output. There are some pre-defined formulas stored as static final fields in the CombineNode class, or you can make your own by using the `SetFunction(BiFunction<Vector2, Vector2, Vector2> func)` method.
 ***
 ### KaliedoNode
 (1 in, 1 out)
+
+This node takes a Vector and conditionally rotates it in order to create a Kaliedoscope effect. The details of this process are outside the scope of a general explanation, please see the KaliedoNode page for a more thorough explanation.
 ***
 ### MandelNode
 (1 in, 1 out)
+
+This node treats the input Vector as a number on the complex plane and applies the Mandelbrot transformation iteratively, then returns a result depending on whether the Vector escaped the iterative function or not. The result of this node is a Mandelbrot Fractal given a map bounded between **[-2,-2]** and **[2,2]**.
 ***
