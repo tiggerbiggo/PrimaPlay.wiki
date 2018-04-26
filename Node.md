@@ -6,16 +6,16 @@ A Node in Prima Play is simply a stage of processing. A node can have inputs and
 ***
 # List of Nodes
 
-* [Generative Nodes](#Generative_Nodes)
-* [Processing Nodes](#Processing Nodes)
-* [Render Nodes](#Render Nodes)
+* [Generative Nodes](#generative_nodes)
+* [Processing Nodes](#processing_nodes)
+* [Render Nodes](#render_nodes)
 
 ## Generative Nodes
 
 Nodes that have only outputs are called **Generative nodes**. A generative node does not rely on other nodes to give it data, it either generates data itself (e.g random noise) or takes data from an external source such as an image file.
 
-* [MapGenNode](#MapGenNode)
-* [NoiseGenNode](#NoiseGenNode)
+* [MapGenNode](#mapgennode)
+* [NoiseGenNode](#noisegennode)
 
 ***
 ### MapGenNode
@@ -35,10 +35,10 @@ A very simple node, generates a random number for every pixel, resulting in nois
 
 Nodes that have both inputs and outputs are called **Processing nodes**. They take data in, transform it in some way and move it along to the next stage. Most nodes you use will likely be processing nodes.
 
-* [TransformNode](#TransformNode)
-* [CombineNode](#CombineNode)
-* [KaliedoNode](#KaliedoNode)
-* [MandelNode](#MandelNode)
+* [TransformNode](#transformnode)
+* [CombineNode](#combinenode)
+* [KaliedoNode](#kaliedonode)
+* [MandelNode](#mandelnode)
 
 ***
 ### TransformNode
