@@ -1,5 +1,3 @@
-Note: This page is incomplete. The list of nodes is 
-
 # Node - Description
 
 A Node in Prima Play is simply a stage of processing. A node can have inputs and outputs which allow it to link to other nodes, creating a "tree" structure. The tree is strictly one-directional, and does not allow self referencing, e.g you cannot link a node to itself, or any node linked to any of its inputs. This is to avoid circular references and stack overflows.
@@ -16,6 +14,7 @@ Nodes that have only outputs are called **Generative nodes**. A generative node 
 
 * [MapGenNode](#mapgennode)
 * [NoiseGenNode](#noisegennode)
+* [ImageInputNode](#imageinputnode)
 
 ***
 ### MapGenNode
@@ -29,11 +28,17 @@ For each pixel, the map generator will return a Vector matching the coordinate t
 ***
 ### NoiseGenNode
 (0 in, 1 out)
+
 A very simple node, generates a random number for every pixel, resulting in noise.
+***
+###ImageInputNode
+(0 in, 1 out)
+
+Although this node technically takes input in the form of an image from the filesystem, it still counts as a Generative node because the data is not from another node. Simply outputs an Image type.
 ***
 ## Processing Nodes
 
-Nodes that have both inputs and outputs are called **Processing nodes**. They take data in, transform it in some way and move it along to the next stage. Most nodes you use will likely be processing nodes.
+Nodes that have both inputs and outputs are called **Processing nodes**. They take data in, transform it in some way and move it along to the next stage. The majority of nodes defined in the program are Processing nodes.
 
 * [TransformNode](#transformnode)
 * [CombineNode](#combinenode)
@@ -44,7 +49,7 @@ Nodes that have both inputs and outputs are called **Processing nodes**. They ta
 ### TransformNode
 (1 in, 1 out)
 
-Basic transform, uses a `Function<Vector2,Vector2>` object to define how the input Vector is transformed. An example can 
+Basic transform, uses a `Function<Vector2,Vector2>` object to define how the input Vector is transformed. An example would be applying a `Math.sin` operation on both the X and Y operators.
 ***
 ### CombineNode
 (2 in, 1 out)
