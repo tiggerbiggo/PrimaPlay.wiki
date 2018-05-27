@@ -1,6 +1,22 @@
 # Node - Description
 
-A Node in Prima Play is simply a stage of processing. A node can have inputs and outputs which allow it to link to other nodes, creating a "tree" structure. The tree is strictly one-directional, and does not allow self referencing, e.g you cannot link a node to itself, or any node linked to any of its inputs. This is to avoid circular references and stack overflows.
+A Node in Prima Play is simply a stage of processing. A node can have inputs and outputs which allow it to link to other nodes, creating a "tree" structure.
+***
+# Classes and Interfaces
+
+##Interfaces
+
+* INodeHasInput
+* INodeHasOutput
+
+These 2 interfaces define a node with either inputs or outputs. These are generally not used unless you need special linking functionality. For most cases you should use the implemented classes;
+
+* NodeHasInput
+* NodeHasOutput
+* NodeInOut
+
+These classes define the 3 types of Node described in the next section. For more details on how to use these classes to create your own nodes, see [TODO](Creating a Node).
+
 ***
 # List of Nodes
 
@@ -20,7 +36,7 @@ Nodes that have only outputs are called **Generative nodes**. A generative node 
 ### MapGenNode
 (0 in, 1 out)
 
-A MapGenNode generates "Maps" (duh). The easiest way to understand the idea of a Map is to think of a 2D graph:
+A MapGenNode generates "Maps". The easiest way to understand the idea of a Map is to think of a 2D coordinate graph:
 
 [img to be added later, imagine it for now :smiley:]
 
@@ -34,7 +50,7 @@ A very simple node, generates a random number for every pixel, resulting in nois
 ### ImageInputNode
 (0 in, 1 out)
 
-Although this node technically takes input in the form of an image from the filesystem, it still counts as a Generative node because the data is not from another node. Simply outputs an Image type.
+Although this node technically takes input in the form of an image from the filesystem, it still counts as a Generative node because the data is not from another node. Simply outputs an Image to a processing node.
 ***
 ## Processing Nodes
 
